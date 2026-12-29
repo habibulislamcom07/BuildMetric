@@ -1,1 +1,3 @@
 google.com, pub-1428550393209506, DIRECT, f08c47fec0942fa0
+
+google-site-verification=6lPOHfD39jKDn8UN8As26uIYX3He3OHbQ2WI773mCkw
